@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Application/Get-PixelVaultApplication.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/05/2026
+ms.date: 12/06/2026
 parent: Application
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultApplication
