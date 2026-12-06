@@ -4,7 +4,8 @@ name: Release
 #                   build/Publish-PixelVaultModule.ps1 to a GitHub release for offline installs
 #
 # PowerShell Gallery - manual only (Run workflow). dry_run (the default) builds & validates the package
-#                   without publishing it
+#                   without publishing it. A real publish also creates the GitHub release (& its tag, when
+#                   the tag does not exist yet) once the module is on the Gallery, then updates CHANGELOG.md
 #
 # The portable applications are never part of the module, users download them with
 # Install-PixelVaultApplication after installing the module. The module supports Windows only, so the jobs
@@ -90,10 +91,16 @@ jobs:
             build/Celerium.PixelVault-${{ steps.version.outputs.version }}.zip
           if-no-files-found: error
 
+  # Runs for a version tag, or after a real (not dry run) PowerShell Gallery publish succeeds. The gallery
+  # job is skipped for a tag push, so !cancelled() keeps this job from being skipped with it
   github-release:
     name: GitHub release
-    needs: build
-    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: [ build, gallery ]
+    if: >-
+      ${{ !cancelled() && needs.build.result == 'success' && (
+        (github.event_name == 'push' && github.ref_type == 'tag') ||
+        (github.event_name == 'workflow_dispatch' && !inputs.dry_run && needs.gallery.result == 'success')
+      ) }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -127,7 +134,7 @@ jobs:
   changelog:
     name: Changelog
     needs: [ build, github-release ]
-    if: success()
+    if: ${{ !cancelled() && needs.github-release.result == 'success' }}
     uses: ./.github/workflows/changelog.yml
     with:
       tag: ${{ needs.build.outputs.tag }}

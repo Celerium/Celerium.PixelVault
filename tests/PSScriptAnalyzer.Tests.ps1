@@ -61,15 +61,25 @@ AfterAll {
 
 Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] with PSScriptAnalyzer" {
 
+    BeforeAll {
+        $Severity       = 'Warning', 'Error'
+        # Nouns such as RoundedCorners are plural by design
+        $ExcludeRule    = 'PSUseSingularNouns'
+        $ManifestRules  = @(Get-ScriptAnalyzerRule -Severity $Severity | Where-Object { $_.RuleName -notin $ExcludeRule } | Select-Object -ExpandProperty RuleName)
+    }
+
     It '[ <Name> ] passes every Warning & Error rule' -ForEach $FileCases {
 
-        $AnalyzerParameters = @{
-            Path        = $FullName
-            Severity    = 'Warning', 'Error'
-            # Nouns such as RoundedCorners are plural by design
-            ExcludeRule = 'PSUseSingularNouns'
+        # PSScriptAnalyzer runs its rules in parallel & several manifest rules call Test-ModuleManifest.
+        # Test-ModuleManifest is not thread safe in Windows PowerShell 5.1 & randomly throws
+        # "Index must be within the bounds of the List" or "Collection was modified" when two rules
+        # run it at the same time, so a manifest is analyzed one rule at a time
+        $Results = if ($FullName -like '*.psd1') {
+            @(foreach ($Rule in $ManifestRules) { Invoke-ScriptAnalyzer -Path $FullName -Severity $Severity -IncludeRule $Rule })
         }
-        $Results = @(Invoke-ScriptAnalyzer @AnalyzerParameters)
+        else {
+            @(Invoke-ScriptAnalyzer -Path $FullName -Severity $Severity -ExcludeRule $ExcludeRule)
+        }
 
         ($Results | ForEach-Object { "$($_.RuleName) line $($_.Line): $($_.Message)" }) | Should -BeNullOrEmpty
 
