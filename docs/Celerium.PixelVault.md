@@ -5,7 +5,7 @@ HelpInfoUri:
 Locale: en-US
 Module Guid: c12b3596-4640-4cd0-a6c9-5768b6ea99bc
 Module Name: Celerium.PixelVault
-ms.date: 12/05/2026
+ms.date: 12/06/2026
 PlatyPS schema version: 2024-05-01
 title: Celerium.PixelVault Module
 parent: Home
