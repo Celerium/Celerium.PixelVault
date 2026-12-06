@@ -28,9 +28,9 @@ nav_order: 1
 
   <p align="center">
     <a href="https://www.powershellgallery.com/packages/Celerium.PixelVault" target="_blank">PowerShell Gallery</a>
-    ·
+    Â·
     <a href="https://github.com/Celerium/Celerium.PixelVault/issues/new/choose" target="_blank">Report Bug</a>
-    ·
+    Â·
     <a href="https://github.com/Celerium/Celerium.PixelVault/issues/new/choose" target="_blank">Request Feature</a>
   </p>
 </div>

@@ -3,8 +3,12 @@
     Installs the PowerShell modules needed to build, test, & document Celerium.PixelVault
 
 .DESCRIPTION
-    The Install-Prerequisites script installs the latest version of each module
-    used by the scripts in the build folder for the current user
+    The Install-Prerequisites script makes sure the latest version of each
+    module used by the scripts in the build folder is installed for the current
+    user. A module that is missing, or older than the latest version in the
+    PowerShell Gallery, is installed. This matters on build agents that ship an
+    older copy, such as the Pester 5 on GitHub's Windows runners, because the
+    test scripts require Pester 6
 
         ModuleBuilder                   - builds the combined module
         Pester                          - unit tests
@@ -18,18 +22,16 @@
 .PARAMETER Modules
     Defines one or more modules to install
 
-.PARAMETER Update
-    Updates modules that are already installed to their latest version
-
 .EXAMPLE
     .\Install-Prerequisites.ps1
 
-    Installs any of the prerequisite modules that are missing
+    Installs the latest version of any prerequisite module that is missing or
+    out of date
 
 .EXAMPLE
-    .\Install-Prerequisites.ps1 -Update -Verbose
+    .\Install-Prerequisites.ps1 -Modules Pester -Verbose
 
-    Installs missing modules & updates the installed ones to their latest version
+    Installs the latest Pester if it is missing or out of date & shows the progress
 
 .LINK
     https://github.com/Celerium/Celerium.PixelVault
@@ -52,10 +54,7 @@
 param (
     [Parameter(Mandatory = $false, ValueFromPipeline = $true)]
     [ValidateNotNullOrEmpty()]
-    [string[]]$Modules = @('ModuleBuilder', 'Pester', 'Microsoft.PowerShell.PlatyPS', 'PSScriptAnalyzer'),
-
-    [Parameter(Mandatory = $false)]
-    [switch]$Update
+    [string[]]$Modules = @('ModuleBuilder', 'Pester', 'Microsoft.PowerShell.PlatyPS', 'PSScriptAnalyzer')
 )
 
 begin {
@@ -91,20 +90,27 @@ process {
 
         $Installed = Get-Module -Name $Module -ListAvailable | Sort-Object -Property Version -Descending | Select-Object -First 1
 
-        if (-not $Installed -or ($Update -and $Installed.Version -lt $Found.Version)) {
+        # Missing or older than the latest version, AGENTS.md requires the latest version of each module
+        if (-not $Installed -or $Installed.Version -lt $Found.Version) {
 
             if ($PSCmdlet.ShouldProcess($Module, "Install version [ $($Found.Version) ]")) {
 
                 Write-Verbose " -       - $(Get-Date -Format MM-dd-HH:mm) - Installing [ $Module ] [ $($Found.Version) ]"
 
                 # SkipPublisherCheck lets Pester replace the copy built into Windows PowerShell
-                Install-Module -Name $Module -RequiredVersion $Found.Version -Repository PSGallery -Scope CurrentUser -Force -AllowClobber -SkipPublisherCheck
+                Install-Module -Name $Module -RequiredVersion $Found.Version -Repository PSGallery -Scope CurrentUser -Force -AllowClobber -SkipPublisherCheck -ErrorAction Stop
+
+                # Fail here, not later in a script that requires the module
+                $Available = Get-Module -Name $Module -ListAvailable | Sort-Object -Property Version -Descending | Select-Object -First 1
+                if (-not $Available -or $Available.Version -lt $Found.Version) {
+                    throw "[ $Module ] [ $($Found.Version) ] was installed but is not available, the newest available version is [ $($Available.Version) ]"
+                }
 
             }
 
         }
         else {
-            Write-Verbose " -       - $(Get-Date -Format MM-dd-HH:mm) - Already installed [ $Module ] [ $($Installed.Version) ]"
+            Write-Verbose " -       - $(Get-Date -Format MM-dd-HH:mm) - The latest version is installed [ $Module ] [ $($Installed.Version) ]"
         }
 
     }

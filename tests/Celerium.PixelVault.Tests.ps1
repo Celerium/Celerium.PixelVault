@@ -73,7 +73,7 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] manifest" {
         }
 
         It 'GUID matches the module identity' {
-            $Module.Guid | Should -Be 'c12b3596-4640-4cd0-a6c9-5768b6ea99bc'
+            $Module.Guid | Should -Be 'c12452b8-dfdd-4f4e-9aea-794ba50d873b'
         }
 
         It 'Author & CompanyName are set' {
