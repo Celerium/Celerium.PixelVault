@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Project documentation
+    url: https://celerium.github.io/Celerium.PixelVault/
+    about: Browse the project's guides and reference documentation
+  - name: ImageMagick documentation
+    url: https://imagemagick.org/command-line-processing/
+    about: Browse the documentation of ImageMagick, the main application used by this module
+  - name: Website
+    url: https://celerium.org
+    about: Check my website

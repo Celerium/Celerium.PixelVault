@@ -1,0 +1,15 @@
+# Celerium.PixelVault rounded corner mask (Magick Vector Graphics)
+#
+# Set-PixelVaultRoundedCorners replaces the {{Tokens}} for each image and draws
+# this file on a transparent canvas the size of the image. White areas are kept
+# and transparent areas are removed, so the card keeps its own size and only the
+# corners are rounded.
+#
+#   {{Width}} {{Height}}    Image size in pixels
+#   {{Right}} {{Bottom}}    Last pixel column & row (Width - 1, Height - 1)
+#   {{Radius}}              Corner radius in pixels
+#
+viewbox 0 0 {{Width}} {{Height}}
+fill white
+stroke none
+roundrectangle 0,0 {{Right}},{{Bottom}} {{Radius}},{{Radius}}

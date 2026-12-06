@@ -1,0 +1,17 @@
+# Portable applications are never committed, Install-PixelVaultApplication downloads them per user
+/build/Applications/
+/Celerium.PixelVault/Resources/Applications/
+.pixelvault/
+
+# Build output
+/build/Celerium.PixelVault/
+/build/*.zip
+/build/*_Results.xml
+
+# Documentation scratch folder
+/docs/temp/
+
+# Converted example images
+/examples/Images/**/converted/
+
+.vscode
