@@ -33,7 +33,7 @@
     Description = 'Converts TCG card images & GIFs to standard sizes & aspect ratios with transparent backgrounds, rounded corners, & lossless compression for archival & display. Wraps the portable 64-bit Windows builds of Gifsicle, ImageMagick, & OxiPNG. Supports Windows PowerShell 5.1 & PowerShell 7+ on 64-bit (x64) Windows.'
 
     # Copyright information of this module
-    Copyright = 'https://github.com/Celerium/Celerium.PixelVault/blob/master/LICENSE'
+    Copyright = 'https://github.com/Celerium/Celerium.PixelVault/blob/main/LICENSE'
 
     # Minimum version of the Windows PowerShell engine required by this module
     PowerShellVersion = '5.1'
@@ -158,7 +158,7 @@
             Tags = @('TCG', 'TradingCards', 'ImageProcessing', 'ImageMagick', 'OxiPNG', 'Gifsicle', 'PNG', 'WebP', 'GIF', 'Lossless', 'PowerShell', 'Windows', 'PSEdition_Desktop', 'PSEdition_Core', 'Celerium')
 
             # A URL to the license for this module.
-            LicenseUri = 'https://github.com/Celerium/Celerium.PixelVault/blob/master/LICENSE'
+            LicenseUri = 'https://github.com/Celerium/Celerium.PixelVault/blob/main/LICENSE'
 
             # A URL to the main website for this project.
             ProjectUri = 'https://github.com/Celerium/Celerium.PixelVault'
@@ -167,7 +167,7 @@
             IconUri = 'https://raw.githubusercontent.com/Celerium/Celerium.PixelVault/refs/heads/main/.github/images/PoSHGallery_Celerium.PixelVault.png'
 
             # ReleaseNotes of this module
-            ReleaseNotes = 'https://github.com/Celerium/Celerium.PixelVault/blob/master/README.md'
+            ReleaseNotes = 'https://github.com/Celerium/Celerium.PixelVault/blob/main/README.md'
 
             # Identifies the module as a prerelease version in online galleries.
             #PreRelease = 'BETA'

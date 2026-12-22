@@ -159,13 +159,13 @@ Run `Get-Command -Module Celerium.PixelVault` for every command & `Get-Help <com
 
 Contributions are what makes the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
 
-See the [CONTRIBUTING](https://github.com/Celerium/Celerium.PixelVault/blob/master/.github/CONTRIBUTING.md) guide & [AGENTS.md](https://github.com/Celerium/Celerium.PixelVault/blob/main/AGENTS.md) for more information about contributing.
+See the [CONTRIBUTING](https://github.com/Celerium/Celerium.PixelVault/blob/main/.github/CONTRIBUTING.md) guide & [AGENTS.md](https://github.com/Celerium/Celerium.PixelVault/blob/main/AGENTS.md) for more information about contributing.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ## License
 
-Distributed under the MIT license. See [LICENSE](https://github.com/Celerium/Celerium.PixelVault/blob/master/LICENSE) for more information.
+Distributed under the MIT license. See [LICENSE](https://github.com/Celerium/Celerium.PixelVault/blob/main/LICENSE) for more information.
 
 The applications this module downloads have their own licenses: [ImageMagick](https://imagemagick.org/script/license.php), [OxiPNG](https://github.com/oxipng/oxipng/blob/master/LICENSE), [Gifsicle](https://github.com/kohler/gifsicle/blob/master/COPYING).
 
@@ -177,7 +177,7 @@ The applications this module downloads have their own licenses: [ImageMagick](ht
 [GitHub_Pages-url]:                 https://github.com/Celerium/Celerium.PixelVault/actions/workflows/pages/pages-build-deployment
 
 [GitHub_License-shield]:            https://img.shields.io/github/license/celerium/Celerium.PixelVault?style=for-the-badge
-[GitHub_License-url]:               https://github.com/Celerium/Celerium.PixelVault/blob/master/LICENSE
+[GitHub_License-url]:               https://github.com/Celerium/Celerium.PixelVault/blob/main/LICENSE
 
 [PoshGallery_Version-shield]:       https://img.shields.io/powershellgallery/v/Celerium.PixelVault?include_prereleases&style=for-the-badge
 [PoshGallery_Version-url]:          https://www.powershellgallery.com/packages/Celerium.PixelVault
