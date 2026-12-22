@@ -185,8 +185,8 @@ A built version contains **only**:
 
 ### Releasing
 
-- **GitHub release:** pushing a version tag builds the module and attaches the zip (made by `build/Publish-PixelVaultModule.ps1`) to a GitHub release, for use on offline systems.
-- **PowerShell Gallery:** publishing is **manual only**. The GitHub Action supports a `dry_run` option.
+- **GitHub release:** pushing a version tag builds the module and attaches the zip (made by `build/Publish-CeleriumModule.ps1`) to a GitHub release, for use on offline systems.
+- **PowerShell Gallery:** a version tag or a manual run publishes (a manual run supports a `dry_run` option), a push to `main` is always a dry run.
 
 ---
 

@@ -54,7 +54,7 @@
 param (
     [Parameter(Mandatory = $false, ValueFromPipeline = $true)]
     [ValidateNotNullOrEmpty()]
-    [string[]]$Modules = @('ModuleBuilder', 'Pester', 'Microsoft.PowerShell.PlatyPS', 'PSScriptAnalyzer')
+    [string[]]$Modules = @('ModuleBuilder', 'Pester', 'Microsoft.PowerShell.PlatyPS', 'PSScriptAnalyzer', 'Microsoft.PowerShell.PSResourceGet')
 )
 
 begin {

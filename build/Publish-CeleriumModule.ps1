@@ -3,7 +3,7 @@
     Packages a built module as a zip & optionally publishes it to the PowerShell Gallery
 
 .DESCRIPTION
-    The Publish-PixelVaultModule script checks a built module
+    The Publish-CeleriumModule script checks a built module
     (build\{ModuleName}\{Version}) and creates build\{ModuleName}-{Version}.zip
     for offline installs & GitHub releases
 
@@ -25,12 +25,12 @@
     environment variable is used
 
 .EXAMPLE
-    .\Publish-PixelVaultModule.ps1 -Version 1.0.0
+    .\Publish-CeleriumModule.ps1 -Version 1.0.0
 
     Creates build\Celerium.PixelVault-1.0.0.zip
 
 .EXAMPLE
-    .\Publish-PixelVaultModule.ps1 -Version 1.0.0 -Publish -WhatIf
+    .\Publish-CeleriumModule.ps1 -Version 1.0.0 -Publish -WhatIf
 
     Shows what would be published to the PowerShell Gallery
 
@@ -40,7 +40,7 @@
 .NOTES
     Copyright 1990-2026 Celerium
 
-    NAME: Publish-PixelVaultModule.ps1
+    NAME: Publish-CeleriumModule.ps1
     Type: PowerShell
 
         AUTHOR:  David Schulte
