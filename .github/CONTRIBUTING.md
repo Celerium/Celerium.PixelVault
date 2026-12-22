@@ -39,7 +39,7 @@
 
   The module supports 64-bit (x64) Windows only. The tests must pass on Windows PowerShell 5.1 and PowerShell 7+ on Windows. Tests tagged `Integration` run the portable applications & are skipped when they are not installed. Tests tagged `Online` check the documentation links & are excluded by default.
 
-* Regenerate the documentation with `./build/Invoke-HelpContent.ps1`, do not edit `docs` by hand. New functions must be added to `docs/functions.csv`.
+* Regenerate the documentation with `./build/Invoke-HelpContent.ps1`, do not edit `docs` by hand. New functions must be added to `docs/functions.csv`. `./build/New-Command.ps1 -Name <Verb-Noun> -Category <Category>` scaffolds a new function with its help & manifest entry.
 
 * Never commit the portable applications (`build/Applications` is ignored) or any credential.
 
