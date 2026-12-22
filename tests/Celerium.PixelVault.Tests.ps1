@@ -82,7 +82,7 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] manifest" {
         }
 
         It 'Copyright points to the license' {
-            $Module.Copyright | Should -Be 'https://github.com/Celerium/Celerium.PixelVault/blob/master/LICENSE'
+            $Module.Copyright | Should -Be 'https://github.com/Celerium/Celerium.PixelVault/blob/main/LICENSE'
         }
 
         It 'Description is set' {
@@ -141,10 +141,10 @@ Describe "Testing the [ $BuildTarget ] version of [ $ModuleName ] manifest" {
         }
 
         It 'Project links are set' {
-            $Module.LicenseUri | Should -Be 'https://github.com/Celerium/Celerium.PixelVault/blob/master/LICENSE'
+            $Module.LicenseUri | Should -Be 'https://github.com/Celerium/Celerium.PixelVault/blob/main/LICENSE'
             $Module.ProjectUri | Should -Be 'https://github.com/Celerium/Celerium.PixelVault'
             $Module.IconUri | Should -Be 'https://raw.githubusercontent.com/Celerium/Celerium.PixelVault/refs/heads/main/.github/images/PoSHGallery_Celerium.PixelVault.png'
-            $Module.ReleaseNotes | Should -Be 'https://github.com/Celerium/Celerium.PixelVault/blob/master/README.md'
+            $Module.ReleaseNotes | Should -Be 'https://github.com/Celerium/Celerium.PixelVault/blob/main/README.md'
         }
 
         It 'HelpInfoUri is empty' {
