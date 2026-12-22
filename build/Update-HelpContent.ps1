@@ -12,6 +12,7 @@ function Update-HelpContent {
         docs\{ModuleName}.md                - the module page
         docs\en-US\{ModuleName}-Help.xml    - MAML external help
         docs\index.md                       - the home page, made from README.md
+        docs\Contributing.md                - the contributing page, a copy of .github\CONTRIBUTING.md
         docs\TrackingCSV.md                 - the function list, made from the CSV
 
     The category of each function comes from the tracking CSV
@@ -221,6 +222,27 @@ nav_order: 1
 $Readme
 "@
     & $WriteFile (Join-Path -Path $HelpDocsPath -ChildPath 'index.md') $HomePage
+
+    #Sync the GitHub pages contributing page with the contributing guide
+    $ContributingPath = Join-Path -Path (Join-Path -Path $RootPath -ChildPath '.github') -ChildPath 'CONTRIBUTING.md'
+    if (Test-Path -Path $ContributingPath -PathType Leaf) {
+
+        $ContributingFrontMatter = @"
+---
+title: Contributing
+parent: Home
+nav_order: 3
+---
+
+[Source Contributing Guide](https://github.com/Celerium/$ModuleName/blob/main/.github/CONTRIBUTING.md)
+
+---
+
+
+"@
+        & $WriteFile (Join-Path -Path $HelpDocsPath -ChildPath 'Contributing.md') ($ContributingFrontMatter + [System.IO.File]::ReadAllText($ContributingPath))
+
+    }
 
     $CsvRows = foreach ($Entry in ($Csv | Sort-Object -Property Category, Function)) {
         "| $($Entry.Category) | [$($Entry.Function)]($GitHubPageUri/site/$($Entry.Category)/$($Entry.Function).html) | $($Entry.Alias) | $($Entry.Visibility) | $($Entry.Example) |"
