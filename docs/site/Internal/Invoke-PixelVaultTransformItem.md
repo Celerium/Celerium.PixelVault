@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Invoke-PixelVaultTransformItem.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Invoke-PixelVaultTransformItem
@@ -28,6 +28,7 @@ Invoke-PixelVaultTransformItem [-SourcePath] <string> [-DestinationPath] <string
  [[-AnimationFormat] <string>] [[-BackgroundColor] <string>] [[-Fuzz] <double>]
  [[-CornerRadius] <int>] [[-ResizeFilter] <string>] [[-Quality] <int>] [-NoUpscale] [-NoTrim]
  [-SkipTransparent] [-SkipRoundedCorners] [-SkipCompress] [-Lossy] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

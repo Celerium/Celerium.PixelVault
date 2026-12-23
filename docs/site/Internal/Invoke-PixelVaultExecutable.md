@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Invoke-PixelVaultExecutable.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Invoke-PixelVaultExecutable
@@ -23,6 +23,7 @@ Runs a portable application with arguments
 
 ```
 Invoke-PixelVaultExecutable [-Name] <string> [-ArgumentList] <string[]> [-AllowExitCode <int[]>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

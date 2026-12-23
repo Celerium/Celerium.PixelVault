@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Get-PixelVaultContentBounds.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultContentBounds
@@ -22,7 +22,7 @@ Finds the box around the visible pixels of an image
 ### __AllParameterSets
 
 ```
-Get-PixelVaultContentBounds [-Path] <string> -Width <int> -Height <int>
+Get-PixelVaultContentBounds [-Path] <string> -Width <int> -Height <int> [<CommonParameters>]
 ```
 
 ## ALIASES

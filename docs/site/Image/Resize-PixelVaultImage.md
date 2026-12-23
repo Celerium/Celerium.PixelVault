@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Image/Resize-PixelVaultImage.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Image
 PlatyPS schema version: 2024-05-01
 title: Resize-PixelVaultImage
@@ -25,7 +25,7 @@ Scales an image & centers it on a transparent canvas of a standard size
 Resize-PixelVaultImage [-Path] <string[]> [[-OutputPath] <string>] [-Size <string>]
  [-Display <string>] [-Orientation <string>] [-MarginPercent <double>] [-CardType <string>]
  [-ResizeFilter <string>] [-NoUpscale] [-NoTrim] [-StillFormat <string>] [-AnimationFormat <string>]
- [-Force] [-WhatIf] [-Confirm]
+ [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Custom
@@ -33,7 +33,7 @@ Resize-PixelVaultImage [-Path] <string[]> [[-OutputPath] <string>] [-Size <strin
 ```
 Resize-PixelVaultImage [-Path] <string[]> [[-OutputPath] <string>] -Width <int> -Height <int>
  [-MarginPercent <double>] [-ResizeFilter <string>] [-NoUpscale] [-NoTrim] [-StillFormat <string>]
- [-AnimationFormat <string>] [-Force] [-WhatIf] [-Confirm]
+ [-AnimationFormat <string>] [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

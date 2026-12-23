@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Image/Invoke-PixelVaultTransform.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Image
 PlatyPS schema version: 2024-05-01
 title: Invoke-PixelVaultTransform
@@ -27,7 +27,7 @@ Invoke-PixelVaultTransform [-Path] <string[]> [[-OutputPath] <string>] [-Recurse
  [-StillFormat <string>] [-AnimationFormat <string>] [-BackgroundColor <string>] [-Fuzz <double>]
  [-CornerRadius <int>] [-ResizeFilter <string>] [-NoUpscale] [-NoTrim] [-SkipTransparent]
  [-SkipRoundedCorners] [-SkipCompress] [-Lossy] [-Quality <int>] [-ThrottleLimit <int>]
- [-RemoveOriginal] [-Force] [-WhatIf] [-Confirm]
+ [-RemoveOriginal] [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Custom
@@ -38,7 +38,7 @@ Invoke-PixelVaultTransform [-Path] <string[]> [[-OutputPath] <string>] -Width <i
  [-AnimationFormat <string>] [-BackgroundColor <string>] [-Fuzz <double>] [-CornerRadius <int>]
  [-ResizeFilter <string>] [-NoUpscale] [-NoTrim] [-SkipTransparent] [-SkipRoundedCorners]
  [-SkipCompress] [-Lossy] [-Quality <int>] [-ThrottleLimit <int>] [-RemoveOriginal] [-Force]
- [-WhatIf] [-Confirm]
+ [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

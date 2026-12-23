@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Preset/Get-PixelVaultSizePreset.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Preset
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultSizePreset
@@ -23,7 +23,7 @@ Shows the canvas & card sizes of each size preset for a display
 
 ```
 Get-PixelVaultSizePreset [[-Size] <string[]>] [-Display <string>] [-Orientation <string>]
- [-CardType <string>] [-MarginPercent <double>]
+ [-CardType <string>] [-MarginPercent <double>] [<CommonParameters>]
 ```
 
 ## ALIASES
