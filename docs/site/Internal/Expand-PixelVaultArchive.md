@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Expand-PixelVaultArchive.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Expand-PixelVaultArchive
@@ -23,6 +23,7 @@ Extracts a downloaded application archive
 
 ```
 Expand-PixelVaultArchive [-Path] <string> [-DestinationPath] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Resolve-PixelVaultExecutable.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Resolve-PixelVaultExecutable
@@ -22,7 +22,7 @@ Finds the working executable of a portable application
 ### __AllParameterSets
 
 ```
-Resolve-PixelVaultExecutable [-Name] <string> [-Version <string>] [-NoCache]
+Resolve-PixelVaultExecutable [-Name] <string> [-Version <string>] [-NoCache] [<CommonParameters>]
 ```
 
 ## ALIASES

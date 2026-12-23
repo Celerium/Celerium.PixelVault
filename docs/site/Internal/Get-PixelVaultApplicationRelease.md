@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Get-PixelVaultApplicationRelease.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultApplicationRelease
@@ -22,7 +22,7 @@ Gets the latest portable release of an application for this platform
 ### __AllParameterSets
 
 ```
-Get-PixelVaultApplicationRelease [-Name] <string>
+Get-PixelVaultApplicationRelease [-Name] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

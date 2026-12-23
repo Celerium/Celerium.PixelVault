@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Get-PixelVaultApplicationPath.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultApplicationPath
@@ -22,7 +22,7 @@ Gets the per-user folder where the portable applications are stored
 ### __AllParameterSets
 
 ```
-Get-PixelVaultApplicationPath [[-Name] <string>]
+Get-PixelVaultApplicationPath [[-Name] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Application/Set-PixelVaultApplicationVersion.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Application
 PlatyPS schema version: 2024-05-01
 title: Set-PixelVaultApplicationVersion
@@ -23,6 +23,7 @@ Chooses which installed version of an application is used
 
 ```
 Set-PixelVaultApplicationVersion [-Name] <string> [-Version] <string> [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

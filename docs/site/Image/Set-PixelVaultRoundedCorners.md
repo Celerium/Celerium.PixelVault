@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Image/Set-PixelVaultRoundedCorners.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Image
 PlatyPS schema version: 2024-05-01
 title: Set-PixelVaultRoundedCorners
@@ -24,7 +24,7 @@ Rounds the square corners of a card to match a real trading card
 ```
 Set-PixelVaultRoundedCorners [-Path] <string[]> [[-OutputPath] <string>] [-CardType <string>]
  [-CornerRadius <int>] [-Tolerance <double>] [-StillFormat <string>] [-AnimationFormat <string>]
- [-Force] [-WhatIf] [-Confirm]
+ [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

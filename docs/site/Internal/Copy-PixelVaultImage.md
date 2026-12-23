@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Copy-PixelVaultImage.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Copy-PixelVaultImage
@@ -23,7 +23,7 @@ Copies an image to a new path, converting it to another format if needed
 
 ```
 Copy-PixelVaultImage [-SourcePath] <string> [-DestinationPath] <string> -OutputFormat <psobject>
- [-IsAnimated <bool>] [-WhatIf] [-Confirm]
+ [-IsAnimated <bool>] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

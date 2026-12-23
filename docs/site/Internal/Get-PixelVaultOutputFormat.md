@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Get-PixelVaultOutputFormat.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultOutputFormat
@@ -23,7 +23,7 @@ Gets the file format & ImageMagick encoder settings for an output image
 
 ```
 Get-PixelVaultOutputFormat [-IsAnimated] <bool> [[-StillFormat] <string>]
- [[-AnimationFormat] <string>]
+ [[-AnimationFormat] <string>] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Get-PixelVaultExecutableVersion.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultExecutableVersion
@@ -22,7 +22,7 @@ Runs an application executable & returns its version
 ### __AllParameterSets
 
 ```
-Get-PixelVaultExecutableVersion [-Name] <string> [-Path] <string>
+Get-PixelVaultExecutableVersion [-Name] <string> [-Path] <string> [<CommonParameters>]
 ```
 
 ## ALIASES

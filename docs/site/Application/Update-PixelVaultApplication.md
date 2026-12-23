@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Application/Update-PixelVaultApplication.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Application
 PlatyPS schema version: 2024-05-01
 title: Update-PixelVaultApplication
@@ -22,7 +22,7 @@ Downloads the latest portable version of the applications
 ### __AllParameterSets
 
 ```
-Update-PixelVaultApplication [[-Name] <string[]>] [-Force] [-WhatIf] [-Confirm]
+Update-PixelVaultApplication [[-Name] <string[]>] [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Write-PixelVaultLog.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Write-PixelVaultLog
@@ -22,7 +22,7 @@ Writes a timestamped Celerium.PixelVault log message
 ### __AllParameterSets
 
 ```
-Write-PixelVaultLog [-Message] <string> [-Level <string>] [-Indent]
+Write-PixelVaultLog [-Message] <string> [-Level <string>] [-Indent] [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Preset/Get-PixelVaultDisplayProfile.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Preset
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultDisplayProfile
@@ -23,6 +23,7 @@ Lists the display device profiles that images can be converted for
 
 ```
 Get-PixelVaultDisplayProfile [[-Name] <string[]>] [-CardType <string>] [-Orientation <string>]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

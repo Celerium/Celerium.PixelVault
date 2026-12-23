@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Image/Compress-PixelVaultImage.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Image
 PlatyPS schema version: 2024-05-01
 title: Compress-PixelVaultImage
@@ -24,6 +24,7 @@ Compresses images, losslessly by default
 ```
 Compress-PixelVaultImage [-Path] <string[]> [[-OutputPath] <string>] [-Lossy] [-Quality <int>]
  [-OptimizationLevel <int>] [-StripMetadata <string>] [-Force] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

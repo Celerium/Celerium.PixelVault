@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Image/Set-PixelVaultTransparent.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/06/2026
+ms.date: 12/23/2026
 parent: Image
 PlatyPS schema version: 2024-05-01
 title: Set-PixelVaultTransparent
@@ -24,7 +24,7 @@ Makes the background around a card transparent
 ```
 Set-PixelVaultTransparent [-Path] <string[]> [[-OutputPath] <string>] [-BackgroundColor <string>]
  [-Fuzz <double>] [-MinimumBorderPercent <double>] [-StillFormat <string>]
- [-AnimationFormat <string>] [-Force] [-WhatIf] [-Confirm]
+ [-AnimationFormat <string>] [-Force] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
