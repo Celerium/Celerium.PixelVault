@@ -5,7 +5,7 @@ grand_parent: Home
 HelpUri: https://celerium.github.io/Celerium.PixelVault/site/Internal/Get-PixelVaultPreset.html
 Locale: en-US
 Module Name: Celerium.PixelVault
-ms.date: 12/23/2026
+ms.date: 01/01/2027
 parent: Internal
 PlatyPS schema version: 2024-05-01
 title: Get-PixelVaultPreset
